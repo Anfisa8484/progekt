@@ -42,6 +42,10 @@ h1 {
   text-align: center;
 }
 
+
+
+
+
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -63,6 +67,12 @@ h1 {
   color: #888;
 }
 
+
+
+
+
+
+
 button {
   border-radius: 8px;
   border: 1px solid transparent;
@@ -82,6 +92,13 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+
+
+
+
+
+
+
 .container {
   display: flex;
   flex-direction: column;
@@ -93,17 +110,22 @@ button:focus-visible {
   display: flex;
   flex-direction: row;
   justify-content:space-between;
+  align-items: center;
   width: 1200px;
 }
   
 .menu {
+  color: #1a1a1a;
   display: flex;
   flex-direction: row;
-  padding: 136px 0;
-  width: 100%;
-  border-radius: 6px;
+  // padding: 136px 0;
+  // width: 100%;
+  // border-radius: 6px;
   justify-content:center; 
+  align-items: center;
+  gap: 10px;
 }
+
 .menu a {
   justify-content:center; 
   color: rgb(0, 0, 0);
@@ -113,7 +135,13 @@ button:focus-visible {
 }
 .menu a:hover {
  
-  color: rgb(32, 32, 32);
+  color: rgb(83, 83, 83);
+}
+
+.logo {
+  padding-right: 20px;
+  width: 75px;
+  height: 40px;
 }
 
 .title {
@@ -121,6 +149,7 @@ button:focus-visible {
   font-optical-sizing: auto;
   font-weight: bold;
   font-style: normal;
+  color: #080808;
   font-size: 96px;
   max-width: 700px;
 }
@@ -129,11 +158,27 @@ button:focus-visible {
   color: #FD665E;
 }
 
+.name{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  color: #080808;
+  justify-content: left;
+  max-width: 600px;
+}
+
 .button {
   background-color: #FD665E;
   border-radius: 5px;
   color: white;
   padding: 15px 30px;
+  width: 250px;
+}
+
+.button:hover{
+  background-color: #f55951;
+  color: white;
 }
 
 .main-section {
@@ -152,8 +197,113 @@ button:focus-visible {
   gap: 50px;
 }
 
+.imgs{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  .img{
+    width: 305px;
+    height: 400px;
+  }
+  
+}
+.rasvorot{
+  display: flex;
+  flex-direction: column;
+  width: 1200px;
+  padding: 45px 0px;
+}
 .image {
-  object-fit: cover;
+  width: 535px;
+  height: 610px;
+}
+
+.main {
+  padding: 45px 0px;
+  display: flex;
+  flex-direction: column;
+  gap:110px;
+  justify-content: center;
+}
+.main-a{
+  padding: 45px 0px;
+  display: flex;
+  flex-direction: row;
+  gap:110px;
+  justify-content: center;
+}
+
+.btn {
+  background-color: #FD665E;
+  border-radius: 5px;
+  color: white;
+  padding: 15px 30px;
+  width: 100px;
+  align-items: center;
+}
+
+.btn:hover{
+  background-color: #f55951;
+  color: white;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.list_name{
+  font-weight: bold;
+  font-style: normal;
+  color: #080808;
+}
+.im-point{
+  padding-right: 20px;
+  width: 85px;
+  height: 65px;
+}
+.point{
+  display: flex;
+  flex-direction: row;
+}
+.list_point{
+  
+  font-weight: bold;
+  font-style: normal;
+  color: #080808;
+}
+
+.citata{
+  display: flex;
+  flex-direction: column;
+  width: 1200px;
+  padding: 45px 0px;
+}
+
+.ttl {
+
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  color: #080808;
+  justify-content: left;
+  max-width: 600px;
+}
+.bloc{
+  display: flex;
+  
+}
+.imge {
+  padding-right: 20px;
+  width: 55px;
+  height: 40px;
+}
+.text{
+  font-style: normal;
+  color: #080808;
+  align-items: flex-end;
+  max-width: 400px;
 }
 
 @media (prefers-color-scheme: light) {
